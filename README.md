@@ -1,6 +1,10 @@
 # Based off of DICOM_Communication_101
-This is a modification of the the companion repo to chapter 4 in [The Varian API Handbook](https://varian.app.box.com/v/Varian-API-Book). It demonstrates the basic DICOM communication methods of C-ECHO, C-FIND, and C-MOVE, when programming against the Varian DICOM services daemon.
+This is a modification of the the companion repo to chapter 4 in [The Varian API Handbook] https://github.com/VarianAPIs/DICOM_Communication_101/tree/master 
 
+It demonstrates the basic DICOM communication methods of C-ECHO, C-FIND, and C-MOVE, when programming against the Varian DICOM services daemon.
+
+DicomCommunicationAlign
+------------------------
 The script consists of three difference classes, where each class demonstrates a different DICOM command. These commands are CEcho, CFind, and CMove, which are the cornerstones of DICOM communication. They are enough to do most of the things you would need in a clinical setting. 
 
 The first class demonstrates the CEcho command. The command CEcho is used to try and ping from your local computer to a DICOM node (usually referred to as daemon). The ping will either return success or failure, depending on your connection
@@ -27,7 +31,8 @@ The script is preconfigured to perform a move the patient ALIGNRT_1 from one DIC
 Some exercises for anyone who wants to play around with the commands.
 1. Try sending other patients, available patients are ALIGNRT_1, ALIGNRT_2, ALIGNRT_3.
 2. Try sending an already sent patient back to the original node.
-3. Try saving the DICOM files to a folder using CStore, which has not been preconfigured, which means it has to be configured by you. The CStore demonstration is also included as a class.
+3. Try saving the DICOM files to a folder using CMove. In CMoveTutorial2 are all the necessary commands to download DICOM files, except nothing else is preconfigured, which means it has to be configured by you.
+4. Try sending a previously download DICOM file back to one of the DICOM nodes using CStore. A CStore demonstration is also included as a class, but needs to be configured to run. Try configuring it and run it.
 
 The DICOM nodes will be open till the end of January for anyone who wants to try it out.
 
